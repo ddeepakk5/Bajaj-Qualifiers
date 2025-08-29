@@ -1,0 +1,15 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Build
+bin/
+target/
